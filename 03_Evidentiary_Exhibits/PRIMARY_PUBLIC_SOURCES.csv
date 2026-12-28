@@ -1,0 +1,5 @@
+source_id,portal_name,url,type,status,notes
+EUROPE-GB-SC-SRC-001,"UK National Archives",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+EUROPE-GB-SC-SRC-002,"National Records of Scotland",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+EUROPE-GB-SC-SRC-003,"Scottish Parliament Holyrood archive",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+EUROPE-GB-SC-SRC-004,"Electoral Commission referendum records",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
